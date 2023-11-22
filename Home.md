@@ -41,7 +41,7 @@ A list of image / video datasets used to train a military vehicle detection algo
 
 ## Data Augmentation
 
-- PyTorch transform package: https://pytorch.org/vision/stable/transforms.html . Specifically, [RandomZoomOut](https://pytorch.org/vision/stable/generated/torchvision.transforms.v2.RandomZoomOut.html#torchvision.transforms.v2.RandomZoomOut)
+- PyTorch transform package: https://pytorch.org/vision/stable/transforms.html . Specifically, [RandomZoomOut](https://pytorch.org/vision/stable/generated/torchvision.transforms.v2.RandomZoomOut.html#torchvision.transforms.v2.RandomZoomOut) and [ScaleJitter](https://pytorch.org/vision/stable/generated/torchvision.transforms.v2.ScaleJitter.html#torchvision.transforms.v2.ScaleJitter)
 - Yolov8 already applies random data augmentation when training : https://github.com/ultralytics/ultralytics/blob/main/ultralytics/data/augment.py (see https://github.com/ultralytics/ultralytics/issues/2701 and https://github.com/ultralytics/yolov5/issues/7572 on how to configure / manage data augmentations with yolo training)
 - [Albumentations](https://github.com/albumentations-team/albumentations) lib
 
