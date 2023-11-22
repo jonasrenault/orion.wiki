@@ -38,3 +38,9 @@ A list of image / video datasets used to train a military vehicle detection algo
     * Armored personnel carrier
     * Military cargo truck
     * Main battle tank
+
+## Data Augmentation
+
+- PyTorch transform package: https://pytorch.org/vision/stable/transforms.html
+- Yolov8 already applies random data augmentation when training : https://github.com/ultralytics/ultralytics/blob/main/ultralytics/data/augment.py (see https://github.com/ultralytics/ultralytics/issues/2701)
+
